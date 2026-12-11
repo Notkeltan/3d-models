@@ -16,4 +16,5 @@ A full-body, rigged 3D model of keltan. This model is still being improved, and 
 
 A full-body, rigged 3D model of Nate Soares (president of MIRI), made from photos with AI tools. Release tag [`nate-soares`](https://github.com/Notkeltan/3d-models/releases/tag/nate-soares).
 
+- `nate-soares-3d-model.glb`: game-ready version for Unity, Unreal, three.js, Godot and most 3D apps. Mixamo-named skeleton, ARKit-style face shapes, and the beard, brows and lashes follow the face shapes. Hair is lightweight strand meshes.
 - `nate-soares-3d-model.blend`: Blender 5.2 scene. The jacket and glasses switch on and off. Run the `nate_tools.py` text once to get a Nate panel in the sidebar, which can also load a Mixamo animation onto the rig.
